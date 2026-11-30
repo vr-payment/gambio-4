@@ -78,7 +78,7 @@ account dashboard.
 
 ## Documentation
 
-[Documentation](https://docs.plugin-documentation.vr-payment.de/vr-payment/gambio-4/1.0.32/docs/en/documentation.html)
+[Documentation](https://docs.plugin-documentation.vr-payment.de/vr-payment/gambio-4/1.0.33/docs/en/documentation.html)
 
 ## License
 
